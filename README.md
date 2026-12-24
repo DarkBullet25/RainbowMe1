@@ -8,8 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/RainbowMe1/classhub-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-classhub-v2-dark.svg"><img src="assets/project-classhub-v2-light.svg" width="49%" alt="classhub-v2"></picture></a>&nbsp;<a href="https://github.com/RainbowMe1/Perpus-Digital"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-perpus-digital-dark.svg"><img src="assets/project-perpus-digital-light.svg" width="49%" alt="Perpus-Digital"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
